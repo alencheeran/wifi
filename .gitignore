@@ -1,0 +1,37 @@
+# Dataset files (too large for GitHub)
+NTU-Fi_HAR/
+NTU-Fi-HumanID/
+*.mat
+
+# Model weights (too large for GitHub)
+model_output/*.pth
+*.pth
+
+# Inference outputs (generated)
+inference_output/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Environment
+.env
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini

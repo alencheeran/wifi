@@ -1,0 +1,29 @@
+{
+  "model": "CSITransformerEncoder",
+  "task": "HAR (WHAT layer)",
+  "dataset": "NTU-Fi_HAR",
+  "classes": [
+    "box",
+    "circle",
+    "clean",
+    "fall",
+    "run",
+    "walk"
+  ],
+  "n_subcarriers": 342,
+  "time_bins": 50,
+  "patch_size": 18,
+  "embed_dim": 128,
+  "depth": 4,
+  "n_heads": 4,
+  "dropout": 0.1,
+  "epochs": 30,
+  "batch_size": 16,
+  "learning_rate": 0.001,
+  "best_test_accuracy": 94.6969696969697,
+  "final_test_accuracy": 94.6969696969697,
+  "total_train_samples": 936,
+  "total_test_samples": 264,
+  "device": "cpu",
+  "training_time_seconds": 193.39645290374756
+}
